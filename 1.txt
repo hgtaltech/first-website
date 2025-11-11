@@ -1,0 +1,2 @@
+Hi line before staging area
+Changed now after adding to staging area
